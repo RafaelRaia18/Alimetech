@@ -387,6 +387,200 @@ body {
     color: var(--cor-verde-principal);
 }
 
+/*--------------------------------------------------------PARTE DO CONTATO--------------------------------------------------------*/
+
+/* Seção Fale Conosco */
+.secao_contato {
+    padding: 48px 0;
+}
+
+.container_contato {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.header_contato {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.selo_contato {
+    display: inline-block;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
+.titulo_contato {
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+}
+
+.subtitulo_contato {
+    color: var(--cor-texto-secundario);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.grade_contato {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.card_contato {
+    background-color: var(--cor-branco);
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(30, 36, 43, 0.06);
+    padding: 28px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.corpo_card_contato {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.titulo_card_contato {
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.descricao_card_contato {
+    color: var(--cor-texto-secundario);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+.item_canal_contato {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.icone_contato {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.label_canal_contato {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--cor-texto-principal);
+    margin: 0 0 2px 0;
+}
+
+.valor_canal_contato {
+    color: var(--cor-texto-secundario);
+    font-size: 0.88rem;
+}
+
+.destaque_parceria_contato {
+    background: linear-gradient(90deg, var(--cor-verde-principal), var(--cor-verde-hover));
+    color: var(--cor-branco);
+    padding: 18px;
+    border-radius: 18px;
+    margin-top: 12px;
+}
+
+.rotulo_destaque_contato {
+    display: block;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    opacity: 0.88;
+    margin-bottom: 4px;
+}
+
+.texto_destaque_contato {
+    font-size: 0.88rem;
+    margin: 0;
+}
+
+/* Formulário */
+.grade_form_contato {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.campo_meio_contato {
+    grid-column: span 1;
+}
+
+.campo_inteiro_contato {
+    grid-column: span 2;
+}
+
+.label_campo_contato {
+    display: block;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--cor-texto-principal);
+    margin-bottom: 6px;
+}
+
+.input_contato,
+.select_contato,
+.textarea_contato {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    color: var(--cor-texto-principal);
+    background-color: var(--cor-branco);
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input_contato:focus,
+.select_contato:focus,
+.textarea_contato:focus {
+    border-color: var(--cor-verde-principal);
+    box-shadow: 0 0 0 3px rgba(39, 155, 97, 0.2);
+}
+
+.botao_contato {
+    background-color: var(--cor-verde-principal);
+    color: var(--cor-branco);
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 26px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.botao_contato:hover {
+    background-color: var(--cor-verde-hover);
+}
+
+/* Responsivo */
 @media (max-width: 900px) {
     .grade_principal {
         grid-template-columns: 1fr;
@@ -399,10 +593,23 @@ body {
     .grade_metricas {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .grade_contato {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 520px) {
     .grade_metricas {
         grid-template-columns: 1fr;
+    }
+
+    .grade_form_contato {
+        grid-template-columns: 1fr;
+    }
+
+    .campo_meio_contato,
+    .campo_inteiro_contato {
+        grid-column: span 1;
     }
 }
