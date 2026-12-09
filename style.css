@@ -165,7 +165,7 @@ body {
     overflow: hidden;
 }
 
-/*PARTE DO SOBRE*/
+/*--------------------------------------------------------PARTE DO SOBRE--------------------------------------------------------*/
 
 .secao {
     background: linear-gradient(180deg, var(--cor-branco) 0%, var(--cor-fundo-suave) 100%);
