@@ -1,0 +1,1109 @@
+/********************************NAV BAR E ESTILOS**************************************/
+/* animação de fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* aqui faz o fade in quando a pagina carrega*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* estilo dos links */
+a {
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+/* efeito dos links */
+a:hover {
+    color: #16A477;
+    transform: scale(1.05);
+}
+
+/* cores do projeto */
+:root {
+    --cor-navbar: #1E242B;
+    --cor-texto-principal: #1C2229;
+    --cor-texto-secundario: #4A5568;
+    --cor-verde-principal: #279B61;
+    --cor-verde-hover: #39B57A;
+    --cor-fundo-pagina: #F7FAF8;
+    --cor-fundo-suave: #E3F3EA;
+    --cor-branco: #FFFFFF;
+    --cor-desabilitado-texto: #9AA3AE;
+    --cor-desabilitado-fundo: #323942;
+}
+
+/* fundo e configurações gerais do corpo */
+body {
+    background: radial-gradient(circle at 85% 45%, var(--cor-fundo-suave) 0%, var(--cor-fundo-pagina) 55%);
+    color: var(--cor-texto-principal);
+    min-height: 100vh;
+}
+
+/* Navbar  */
+.navbar-alimentech {
+    background-color: var(--cor-navbar);
+    box-shadow: 0 10px 25px rgba(30, 36, 43, 0.14);
+}
+
+/* borda da navbar */
+.navbar-arredondada {
+    border-radius: 50px;
+}
+
+/* ajuste da navbar no celular */
+@media (max-width: 767.98px) {
+    .navbar-arredondada {
+        border-radius: 24px;
+    }
+}
+
+/* deixa a logo legível */
+.logo-navbar {
+    filter: invert(1) hue-rotate(180deg) brightness(1.25) contrast(1.15);
+    mix-blend-mode: lighten;
+}
+
+/* links da navbar */
+.navbar-alimentech .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+}
+
+/* link e hover da navbar */
+.navbar-alimentech .nav-link:hover,
+.navbar-alimentech .nav-link.active {
+    color: var(--cor-branco);
+}
+
+/* colaborador desabilitado*/
+.nav-link-embreve {
+    background-color: var(--cor-desabilitado-fundo);
+    color: var(--cor-desabilitado-texto) !important;
+    border-radius: 50px;
+    padding: 6px 14px !important;
+    cursor: not-allowed;
+}
+
+/* elementos da navbar e botões */
+.dropdown-arredondado {
+    border-radius: 18px;
+    padding: 8px;
+}
+
+/* itens do menu */
+.dropdown-arredondado .dropdown-item {
+    border-radius: 10px;
+}
+
+/* campo de busca */
+.input-arredondado {
+    border-radius: 50px;
+    padding-left: 16px;
+}
+
+/* botões em formato arredondado */
+.btn-arredondado {
+    border-radius: 50px;
+}
+
+/* botão principal da AlimenTech */
+.btn-alimentech {
+    background-color: var(--cor-verde-principal);
+    color: var(--cor-branco);
+    border: none;
+    font-weight: 600;
+}
+
+/* hover do botão principal */
+.btn-alimentech:hover {
+    background-color: var(--cor-verde-hover);
+    color: var(--cor-branco);
+}
+
+/***************************** PARTE DA HOME***************************/
+/* tipografia hero */
+.titulo-hero {
+    color: var(--cor-texto-principal);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+/* parágrafo do hero */
+.texto-hero {
+    color: var(--cor-texto-secundario);
+}
+
+/* composição visual da coluna da direita */
+.hero-visual-wrapper {
+    max-width: 480px;
+    padding: 20px;
+}
+
+/* círculo atrás da imagem */
+.hero-circulo-fundo {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(39, 155, 97, 0.16) 0%, rgba(39, 155, 97, 0) 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+/* card de imagem */
+.hero-card-imagem {
+    position: relative;
+    z-index: 1;
+    height: 390px;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 6px solid var(--cor-branco);
+}
+
+/* legenda dentro do card*/
+.hero-card-legenda {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(6px);
+    padding: 12px 16px;
+    border-radius: 20px;
+}
+
+/* badge flutuante */
+.badge-flutuante {
+    position: absolute;
+    z-index: 2;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: var(--cor-verde-principal);
+    color: var(--cor-branco);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border: 4px solid var(--cor-branco);
+}
+
+/* posição do badge de topo de setas em circulo*/
+.badge-topo {
+    top: 36px;
+    left: -6px;
+}
+
+/* posição do badge de baixo de reciclagem */
+.badge-baixo {
+    bottom: 24px;
+    left: -6px;
+}
+
+/* logo */
+.logo-hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+/****************************PARTE DO SOBRE *********************************/
+
+/* fundo e espaçamento do sobre */
+.secao {
+    background: linear-gradient(180deg, var(--cor-branco) 0%, var(--cor-fundo-suave) 100%);
+    padding: 80px 0;
+    color: var(--cor-texto-principal);
+}
+
+/* cabeçalho no centro do sobre */
+.header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+/* selo da parte de cima do sobre */
+.selo {
+    display: inline-block;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
+/* título do sobre */
+.titulo {
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+}
+
+/* subtítulo do sobre */
+.subtitulo {
+    color: var(--cor-texto-secundario);
+    margin-bottom: 0;
+}
+
+/* grade principal em 2 colunas */
+.grade_principal {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+/* subtítulo da parte principal */
+.subtitulo_bloco {
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+/* destaque em verde */
+.destaque {
+    display: block;
+    color: var(--cor-verde-principal);
+}
+
+/* texto de descrição */
+.texto {
+    color: var(--cor-texto-secundario);
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* moldura da imagem no sobre */
+.box_imagem {
+    position: relative;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 6px solid var(--cor-branco);
+    box-shadow: 0 18px 36px rgba(30, 36, 43, 0.1);
+}
+
+/* imagem do sobre */
+.img_bloco {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    display: block;
+}
+
+/* quadrado arredondado no canto da imagem pra colocar legenda */
+.etiqueta_imagem {
+    position: absolute;
+    bottom: 14px;
+    right: 14px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(6px);
+    color: var(--cor-texto-principal);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(30, 36, 43, 0.1);
+}
+
+/* espaçamento na parte de operação */
+.bloco_operacao {
+    margin-bottom: 36px;
+}
+
+/* titulo de operação */
+.rotulo {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--cor-verde-principal);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+/* os 3 cards */
+.grade_cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* card do sobre */
+.card_info {
+    background-color: var(--cor-branco);
+    border: 1px solid rgba(39, 155, 97, 0.16);
+    border-radius: 24px;
+    padding: 24px;
+    height: 100%;
+    box-shadow: 0 10px 25px rgba(30, 36, 43, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* elevação do card com info em hover */
+.card_info:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(39, 155, 97, 0.12);
+}
+
+/* ícone dentro do card com info */
+.icone {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin-bottom: 14px;
+}
+
+/* título do card com info */
+.titulo_card {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    margin-bottom: 8px;
+}
+
+/* descrição do card com info */
+.texto_card {
+    font-size: 0.92rem;
+    color: var(--cor-texto-secundario);
+    margin-bottom: 0;
+}
+
+/* banner na cor verde */
+.banner {
+    background: linear-gradient(90deg, var(--cor-verde-principal) 0%, var(--cor-verde-hover) 100%);
+    border-radius: 24px;
+    padding: 28px 32px;
+    color: var(--cor-branco);
+    margin-bottom: 32px;
+    box-shadow: 0 14px 30px rgba(39, 155, 97, 0.22);
+}
+
+/* titulo dentro do banner  */
+.rotulo_banner {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    opacity: 0.88;
+    margin-bottom: 16px;
+}
+
+/* 4 colunas para banner */
+.grade_metricas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+/* valor em destaque */
+.valor_metrica {
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+/* descrição do valor no banner */
+.desc_metrica {
+    font-size: 0.85rem;
+    opacity: 0.92;
+}
+
+/* área de botões no sobre */
+.botoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+/* botão principal no sobre */
+.botao_principal {
+    display: inline-block;
+    background-color: var(--cor-verde-principal);
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 8px 18px;
+    border-radius: 50px;
+    transition: background-color 0.2s ease;
+}
+
+/* hover do botão principal do sobre */
+.botao_principal:hover {
+    background-color: var(--cor-verde-hover);
+    color: var(--cor-branco);
+}
+
+/* link secundário do sobre */
+.link_secundario {
+    color: var(--cor-texto-principal);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* hover desse link secundário do sobre */
+.link_secundario:hover {
+    color: var(--cor-verde-principal);
+}
+
+/*************************************PARTE DO CONTATO******************************/
+
+/* parte de fale conosco */
+.secao_contato {
+    padding: 48px 0;
+}
+
+/* container do contato */
+.container_contato {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* cabeçalho do contato */
+.header_contato {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+/* badge do contato */
+.selo_contato {
+    display: inline-block;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
+/* título do contato */
+.titulo_contato {
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+}
+
+/* subtítulo do contato */
+.subtitulo_contato {
+    color: var(--cor-texto-secundario);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* parte principal do contato de canais e formulário */
+.grade_contato {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* card da parte de contato */
+.card_contato {
+    background-color: var(--cor-branco);
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(30, 36, 43, 0.06);
+    padding: 28px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* corpo do card de contato */
+.corpo_card_contato {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+/* título dentro do card de contato */
+.titulo_card_contato {
+    font-weight: 700;
+    color: var(--cor-texto-principal);
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+/* descrição dentro do card de contato */
+.descricao_card_contato {
+    color: var(--cor-texto-secundario);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+/* item do canal de atendimento */
+.item_canal_contato {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+/* icone no canal de contato */
+.icone_contato {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* nome do canal */
+.label_canal_contato {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--cor-texto-principal);
+    margin: 0 0 2px 0;
+}
+
+/* infos do canal de contato */
+.valor_canal_contato {
+    color: var(--cor-texto-secundario);
+    font-size: 0.88rem;
+}
+
+/* destaque de parceria em contato */
+.destaque_parceria_contato {
+    background: linear-gradient(90deg, var(--cor-verde-principal), var(--cor-verde-hover));
+    color: var(--cor-branco);
+    padding: 18px;
+    border-radius: 18px;
+    margin-top: 12px;
+}
+
+/* titulo da caixa de parceria */
+.rotulo_destaque_contato {
+    display: block;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    opacity: 0.88;
+    margin-bottom: 4px;
+}
+
+/* descrição na caixa de parceria */
+.texto_destaque_contato {
+    font-size: 0.88rem;
+    margin: 0;
+}
+
+/* forms de contato */
+.grade_form_contato {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+/* campo da metade da linha */
+.campo_meio_contato {
+    grid-column: span 1;
+}
+
+/* campo da linha inteira */
+.campo_inteiro_contato {
+    grid-column: span 2;
+}
+
+/* titulos do forms */
+.label_campo_contato {
+    display: block;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--cor-texto-principal);
+    margin-bottom: 6px;
+}
+
+/* inputs, selects e textarea do forms */
+.input_contato,
+.select_contato,
+.textarea_contato {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    color: var(--cor-texto-principal);
+    background-color: var(--cor-branco);
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* foco no forms de contato*/
+.input_contato:focus,
+.select_contato:focus,
+.textarea_contato:focus {
+    border-color: var(--cor-verde-principal);
+    box-shadow: 0 0 0 3px rgba(39, 155, 97, 0.2);
+}
+
+/* botão de envio do forms */
+.botao_contato {
+    background-color: var(--cor-verde-principal);
+    color: var(--cor-branco);
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 26px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* hover do botão de enviar */
+.botao_contato:hover {
+    background-color: var(--cor-verde-hover);
+}
+
+/* responsivo */
+@media (max-width: 900px) {
+    .grade_principal {
+        grid-template-columns: 1fr;
+    }
+
+    .grade_cards {
+        grid-template-columns: 1fr;
+    }
+
+    .grade_metricas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grade_contato {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ajustes para telas */
+@media (max-width: 520px) {
+    .grade_metricas {
+        grid-template-columns: 1fr;
+    }
+
+    .grade_form_contato {
+        grid-template-columns: 1fr;
+    }
+
+    .campo_meio_contato,
+    .campo_inteiro_contato {
+        grid-column: span 1;
+    }
+}
+
+/* botao de busca */
+.btn-buscar {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #83838392;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* hover do botão busca */
+.btn-buscar:hover {
+    background-color: #0aa658;
+}
+
+/* hover do botão alimentech */
+.btn-alimentech:hover {
+    background-color: var(--cor-verde-hover);
+    color: var(--cor-branco);
+}
+
+/************************* PARTE DO FOOTER**********************/
+
+/* footer alimentech */
+.footer-alimentech {
+    background-color: var(--cor-navbar);
+    color: #B0B8C1;
+}
+
+/* logo no rodapé */
+.logo-footer {
+    filter: invert(1) hue-rotate(180deg) brightness(1.25) contrast(1.15);
+    mix-blend-mode: lighten;
+}
+
+/* textos descritivos do rodapé */
+.footer-texto {
+    color: #9AA3AE;
+    line-height: 1.6;
+}
+
+/* links do rodapé */
+.footer-link {
+    color: #B0B8C1;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+/* hover dos links do rodapé */
+.footer-link:hover {
+    color: var(--cor-verde-hover);
+}
+
+/* ícones de redes sociais no footer */
+.footer-social-icon {
+    color: #B0B8C1;
+    font-size: 1.15rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+/* hover dos ícones de redes sociais */
+.footer-social-icon:hover {
+    color: var(--cor-verde-hover);
+    transform: translateY(-2px);
+}
+
+/* linha pra dividir */
+.footer-divisor {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* campo de email */
+.footer-input {
+    background-color: #2B333C;
+    border: 1px solid #3A434E;
+    color: #FFFFFF;
+    border-radius: 8px;
+    max-width: 280px;
+}
+
+/* texto de exemplo dentro do campo de e-mail */
+.footer-input::placeholder {
+    color: #8C95A0;
+}
+
+/* destaque quando clica pra digitar email */
+.footer-input:focus {
+    background-color: #2B333C;
+    color: #FFFFFF;
+    border-color: var(--cor-verde-principal);
+    box-shadow: 0 0 0 0.2rem rgba(39, 155, 97, 0.25);
+}
+
+/* largura de email na tela */
+@media (max-width: 575.98px) {
+    .footer-input {
+        max-width: 100%;
+    }
+}
+
+/**************************PÁGINA INSTITUIÇÃO***************************/
+
+/* largura máxima da intro */
+.instituicao-intro {
+    max-width: 850px;
+}
+
+/* badge de instituição */
+.etiqueta-secao {
+    display: inline-block;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 50px;
+}
+
+/* título principal da parte de instituição */
+.instituicao-intro h1 {
+    color: var(--cor-texto-principal);
+    letter-spacing: -0.03em;
+}
+
+/* texto de descrição da intro */
+.instituicao-intro p {
+    color: var(--cor-texto-secundario);
+    line-height: 1.7;
+}
+
+/* painel de informações */
+.painel-resumo {
+    background-color: var(--cor-branco);
+    border: 1px solid rgba(39, 155, 97, 0.15);
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(30, 36, 43, 0.05);
+}
+
+/* item dentro do painel */
+.resumo-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* icone do item de resumo */
+.resumo-item > i {
+    width: 46px;
+    height: 46px;
+    background-color: var(--cor-fundo-suave);
+    color: var(--cor-verde-principal);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+/* quebra de linha dos textos */
+.resumo-item strong,
+.resumo-item span {
+    display: block;
+}
+
+/* título em destaque no resumo */
+.resumo-item strong {
+    color: var(--cor-texto-principal);
+    font-size: 0.95rem;
+}
+
+/* subtítulo no item de resumo */
+.resumo-item span {
+    color: var(--cor-texto-secundario);
+    font-size: 0.82rem;
+}
+
+/* texto de apoio */
+.texto-apoio {
+    color: var(--cor-texto-secundario);
+}
+
+/* linha divisória dos filtros */
+.filtros-produtos {
+    border-bottom: 1px solid rgba(39, 155, 97, 0.18);
+    padding-bottom: 16px;
+}
+
+/* botão de filtro por categoria */
+.filtro-produto {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--cor-texto-secundario);
+    background-color: var(--cor-branco);
+    border: 1px solid #dce7df;
+    border-radius: 50px;
+    padding: 9px 18px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+/* filtro e hover */
+.filtro-produto:hover,
+.filtro-produto.ativo {
+    background-color: var(--cor-verde-principal);
+    color: var(--cor-branco);
+    border-color: var(--cor-verde-principal);
+}
+
+/* card de cada produto */
+.card-produto {
+    background-color: var(--cor-branco);
+    border: 1px solid rgba(39, 155, 97, 0.15);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(30, 36, 43, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* elevação do card do produto no hover */
+.card-produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(39, 155, 97, 0.12);
+}
+
+/* área da imagem no produto */
+.produto-imagem {
+    height: 155px;
+    background: linear-gradient(
+        135deg,
+        var(--cor-fundo-suave),
+        #f5faf6
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* ícone central da área de imagem no produto */
+.produto-imagem > i {
+    color: var(--cor-verde-principal);
+    font-size: 4rem;
+    opacity: 0.8;
+}
+
+/* badge em prazo de validade */
+.prazo {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 6px 11px;
+    border-radius: 50px;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+/* cor de prazo curto */
+.prazo-curto {
+    background-color: #fff0e8;
+    color: #b85b27;
+}
+
+/* cor de prazo médio */
+.prazo-medio {
+    background-color: #fff8df;
+    color: #947000;
+}
+
+/* cor de prazo longo */
+.prazo-longo {
+    background-color: #e3f3ea;
+    color: #247b4e;
+}
+
+/* espaçamento interno do card de produto */
+.card-produto .card-body {
+    padding: 20px;
+}
+
+/* categoria do produto */
+.categoria-produto {
+    color: var(--cor-verde-principal);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+/* nome do produto */
+.card-produto h3 {
+    color: var(--cor-texto-principal);
+    min-height: 48px;
+}
+
+/* origem ou fornecedor */
+.origem-produto {
+    color: var(--cor-texto-secundario);
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+}
+
+/* origem do produto */
+.origem-produto i {
+    color: var(--cor-verde-principal);
+}
+
+/* descrição do produto */
+.descricao-produto {
+    color: var(--cor-texto-secundario);
+    font-size: 0.86rem;
+    line-height: 1.5;
+}
+
+/* titulo acima do preço */
+.rotulo-preco {
+    display: block;
+    color: var(--cor-texto-secundario);
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+/* valor do preço do produto */
+.preco-produto {
+    color: var(--cor-verde-principal);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+/* aviso sobre validade */
+.aviso-validade {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background-color: var(--cor-fundo-suave);
+    border: 1px solid rgba(39, 155, 97, 0.2);
+    border-radius: 18px;
+    padding: 20px;
+    color: var(--cor-texto-secundario);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* ícone do aviso de validade */
+.aviso-validade i {
+    color: var(--cor-verde-principal);
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+/* página instituição no celular */
+@media (max-width: 767.98px) {
+    .instituicao-intro h1 {
+        font-size: 2rem;
+    }
+
+    .painel-resumo {
+        padding: 20px;
+    }
+
+    .resumo-item {
+        margin-bottom: 10px;
+    }
+
+    .produto-imagem {
+        height: 140px;
+    }
+
+    .filtros-produtos {
+        gap: 8px !important;
+    }
+
+    .filtro-produto {
+        font-size: 0.8rem;
+        padding: 8px 13px;
+    }
+}

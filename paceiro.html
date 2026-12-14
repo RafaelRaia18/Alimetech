@@ -1,0 +1,534 @@
+<!-- Seja um parceiro -->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlimenTech-seja-paceiro.com</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- inicio do header -->
+<header class="py-3">
+    <div class="container">
+
+        <!-- logo -->
+        <nav class="navbar navbar-expand-md navbar-alimentech navbar-arredondada px-3 py-2" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand d-flex align-items-center">
+                    <img src="assets/Logo.png" alt="AlimenTech" height="42" class="logo-navbar">
+                </a>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarDarkMenu" aria-controls="navbarDarkMenu" aria-expanded="false" aria-label="Alternar navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- nav bar com as funções para cada link -->
+                <div class="collapse navbar-collapse" id="navbarDarkMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-md-0 align-items-md-center gap-md-2">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sobre.html">Sobre</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </a>
+                            <ul class="dropdown-menu dropdown-arredondado shadow-lg border-0">
+                                <li><a class="dropdown-item" href="paceiro.html">Seja Parceiro</a></li>
+                                <li><a class="dropdown-item" href="comofunciona.html">Como Funciona</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="contato.html">Fale Conosco</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled nav-link-embreve" aria-disabled="true">
+                                Colaborador
+                            </a>
+                        </li>
+                    </ul>
+                <!-- fim do nav bar -->
+
+                    <!-- barra de pesquisa -->
+                    <form class="d-flex gap-2 mt-2 mt-md-0" role="search">
+                        <input class="form-control input-arredondado" type="search" placeholder="Pesquisar" aria-label="Pesquisar">
+                        <button class="btn-buscar" type="submit">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="18" height="18" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+            </button>
+                    </form>
+                    <!-- fim da barra de pesquisa -->
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<main class="container py-5">
+
+    <!-- intor da área da instituição -->
+    <section class="instituicao-intro mb-5">
+        <!-- badge da parte de instituição -->
+        <span class="etiqueta-secao">
+            <i class="bi bi-basket2-fill me-2"></i>Área da instituição
+        </span>
+
+        <!-- título principal -->
+        <h1 class="display-5 fw-bold mt-3 mb-3">
+            Alimentos disponíveis para sua instituição
+        </h1>
+
+        <!-- texto descritivo -->
+        <p class="lead mb-0">
+            Encontre produtos de mercados parceiros que estão próximos do vencimento,
+            mas ainda dentro do prazo de validade. Os itens são oferecidos pelo preço
+            de custo, sem margem de lucro.
+        </p>
+    </section>
+
+
+    <!-- painel de informações -->
+    <section class="painel-resumo mb-5">
+        <div class="row g-3 align-items-center">
+
+            <!-- preço de custo -->
+            <div class="col-md-4">
+                <div class="resumo-item">
+                    <i class="bi bi-tag-fill"></i>
+                    <div>
+                        <strong>Preço de custo</strong>
+                        <span>Sem acréscimo de lucro</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- validade -->
+            <div class="col-md-4">
+                <div class="resumo-item">
+                    <i class="bi bi-clock-history"></i>
+                    <div>
+                        <strong>Validade informada</strong>
+                        <span>Confira o prazo de cada item</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- mercados parceiros -->
+            <div class="col-md-4">
+                <div class="resumo-item">
+                    <i class="bi bi-shop"></i>
+                    <div>
+                        <strong>Mercados parceiros</strong>
+                        <span>Origem identificada em cada oferta</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CATEGORIAS -->
+    <section class="mb-5">
+
+        <!-- título principal de produtos -->
+        <div class="mb-4">
+            <h2 class="h3 fw-bold mb-1">Produtos disponíveis</h2>
+            <p class="texto-apoio mb-0">
+                Confira os alimentos disponíveis nos mercados parceiros.
+            </p>
+        </div>
+
+        <!-- menu de filtros por categoria -->
+        <nav class="filtros-produtos d-flex flex-wrap gap-2 mb-4">
+            <a href="#todos" class="filtro-produto ativo">Todos os produtos</a>
+            <a href="#cesta-basica" class="filtro-produto">Cesta básica</a>
+            <a href="#graos-massas" class="filtro-produto">Grãos e massas</a>
+            <a href="#enlatados" class="filtro-produto">Enlatados</a>
+            <a href="#outros" class="filtro-produto">Outros</a>
+        </nav>
+
+
+        <!-- TODOS OS PRODUTOS -->
+        <div id="todos" class="row g-4">
+
+            <!-- arroz -->
+            <div class="col-sm-6 col-lg-4 col-xl-3" id="cesta-basica">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-bag-heart"></i>
+                        <span class="prazo prazo-curto">Vence em 3 dias</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Cesta básica</span>
+                        <h3 class="h5 fw-bold">Arroz tipo 1 — 5 kg</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Centro
+                        </p>
+
+                        <p class="descricao-produto">
+                            Pacote fechado, armazenado em local seco e adequado.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 18,90</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- feijão -->
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-bag"></i>
+                        <span class="prazo prazo-curto">Vence em 5 dias</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Cesta básica</span>
+                        <h3 class="h5 fw-bold">Feijão carioca — 1 kg</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Centro
+                        </p>
+
+                        <p class="descricao-produto">
+                            Embalagem íntegra, produto próprio para consumo.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 5,80</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- oleo -->
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-droplet-half"></i>
+                        <span class="prazo prazo-medio">Vence em 1 semana</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Cesta básica</span>
+                        <h3 class="h5 fw-bold">Óleo de soja — 900 ml</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Catolé
+                        </p>
+
+                        <p class="descricao-produto">
+                            Garrafa lacrada, sem sinais de vazamento.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 5,20</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- macarrão -->
+            <div class="col-sm-6 col-lg-4 col-xl-3" id="graos-massas">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-egg-fried"></i>
+                        <span class="prazo prazo-medio">Vence em 10 dias</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Grãos e massas</span>
+                        <h3 class="h5 fw-bold">Macarrão espaguete — 500 g</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Catolé
+                        </p>
+
+                        <p class="descricao-produto">
+                            Pacote fechado, ideal para refeições coletivas.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 2,60</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- milho -->
+            <div class="col-sm-6 col-lg-4 col-xl-3" id="enlatados">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-cup-straw"></i>
+                        <span class="prazo prazo-medio">Vence em 12 dias</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Enlatados</span>
+                        <h3 class="h5 fw-bold">Milho verde — 170 g</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Liberdade
+                        </p>
+
+                        <p class="descricao-produto">
+                            Lata sem amassados, estufamento ou ferrugem.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 2,90</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- açúcar -->
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-box-seam"></i>
+                        <span class="prazo prazo-curto">Vence em 4 dias</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Cesta básica</span>
+                        <h3 class="h5 fw-bold">Açúcar cristal — 1 kg</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Centro
+                        </p>
+
+                        <p class="descricao-produto">
+                            Pacote íntegro e sem umidade.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 3,40</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- biscoito -->
+            <div class="col-sm-6 col-lg-4 col-xl-3" id="outros">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-cookie"></i>
+                        <span class="prazo prazo-medio">Vence em 2 semanas</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Outros</span>
+                        <h3 class="h5 fw-bold">Biscoito cream cracker — 350 g</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Liberdade
+                        </p>
+
+                        <p class="descricao-produto">
+                            Pacote lacrado, mantido em prateleira seca.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 3,10</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+            <!-- farinha -->
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <article class="card card-produto h-100">
+                    <!-- imagem e prazo de validade -->
+                    <div class="produto-imagem">
+                        <i class="bi bi-basket"></i>
+                        <span class="prazo prazo-longo">Vence em 3 semanas</span>
+                    </div>
+
+                    <!-- informações e preço do produto -->
+                    <div class="card-body d-flex flex-column">
+                        <span class="categoria-produto">Cesta básica</span>
+                        <h3 class="h5 fw-bold">Farinha de mandioca — 1 kg</h3>
+
+                        <p class="origem-produto">
+                            <i class="bi bi-shop me-1"></i>
+                            Mercado parceiro — Unidade Catolé
+                        </p>
+
+                        <p class="descricao-produto">
+                            Embalagem fechada e conservada corretamente.
+                        </p>
+
+                        <div class="mt-auto">
+                            <span class="rotulo-preco">Preço de custo</span>
+                            <div class="preco-produto">R$ 4,50</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- aviso sobre prazos e valores -->
+    <aside class="aviso-validade mt-5">
+        <i class="bi bi-info-circle-fill"></i>
+
+        <p class="mb-0">
+            <strong>Atenção:</strong> os prazos e valores desta página são dados fictícios
+            para demonstração do projeto. Em uma operação real, cada mercado deverá
+            informar o lote, a data exata de validade, a quantidade disponível e o
+            preço de aquisição. A retirada deve ocorrer antes do vencimento e os
+            produtos precisam estar próprios para consumo.
+        </p>
+    </aside>
+
+</main>
+
+<footer class="footer-alimentech text-light pt-5 pb-4 mt-5">
+    <div class="container">
+        <!-- quatro colunas principais -->
+        <div class="row g-4 pb-5">
+            <!-- logo, slogan e redes Sociais icones -->
+            <div class="col-lg-4 col-md-6">
+                <a href="index.html" class="d-inline-block mb-3">
+                    <img src="assets/Logo.png" alt="AlimenTech" height="34" class="logo-footer">
+                </a>
+                <p class="footer-texto small pe-lg-4 mb-4">
+                    Tecnologia que transforma desperdício em oportunidade. Conectando estabelecimentos e ONGs por um futuro mais sustentável.
+                </p>
+                <div class="d-flex gap-3">
+                    <a href="#" class="footer-social-icon" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- a parte de navegação -->
+            <div class="col-lg-2 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Navegação</h6>
+                <ul class="list-unstyled d-flex flex-column gap-2 small mb-0">
+                    <li><a href="index.html" class="footer-link">Início</a></li>
+                    <li><a href="sobre.html" class="footer-link">Sobre</a></li>
+                    <li><a href="paceiro.html" class="footer-link">Seja Parceiro</a></li>
+                    <li><a href="comofunciona.html" class="footer-link">Como Funciona</a></li>
+                    <li><a href="contato.html" class="footer-link">Fale Conosco</a></li>
+                </ul>
+            </div>
+
+            <!-- pra os parceiros -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Para Parceiros</h6>
+                <ul class="list-unstyled d-flex flex-column gap-2 small mb-0">
+                    <li><a href="paceiro.html" class="footer-link">Mercados &amp; Supermercados</a></li>
+                    <li><a href="paceiro.html" class="footer-link">ONGs Cadastradas</a></li>
+                    <li><a href="#" class="footer-link">Portal do Impacto</a></li>
+                    <li><a href="#" class="footer-link">Área Restrita</a></li>
+                </ul>
+            </div>
+
+            <!-- parte de contato -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold text-white mb-3">Contato</h6>
+                <ul class="list-unstyled d-flex flex-column gap-2 small footer-texto mb-0">
+                    <li class="d-flex align-items-center gap-2">
+                        <i class="bi bi-envelope text-white-50"></i>
+                        <span>contato@alimentech.com</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2">
+                        <i class="bi bi-telephone text-white-50"></i>
+                        <span>+55 (88) 99788-7816</span>
+                    </li>
+                    <li class="d-flex align-items-center gap-2">
+                        <i class="bi bi-geo-alt text-white-50"></i>
+                        <span>Campina Grande - PB</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- de inscrever -->
+        <div class="row align-items-center py-4 footer-divisor g-3">
+            <div class="col-lg-6">
+                <h6 class="fw-bold text-white mb-0">Fique por dentro das novidades</h6>
+            </div>
+            <div class="col-lg-6">
+                <form class="d-flex flex-column flex-sm-row justify-content-lg-end gap-2">
+                    <input type="email" class="form-control footer-input" placeholder="Seja um Colaborador" aria-label="Adicionar um newsletter">
+                    <button type="submit" class="btn btn-alimentech px-4 fw-semibold">Inscrever-se</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-4 footer-divisor small footer-texto">
+            <p class="mb-2 mb-sm-0">© 2026 AlimenTech. Todos os direitos reservados.</p>
+            <div class="d-flex align-items-center gap-3">
+                <a href="termos.html" class="footer-link">Termos de Uso</a>
+                <span class="opacity-50">|</span>
+                <a href="privacidade.html" class="footer-link">Política de Privacidade</a>
+            </div>
+        </div>
+    </div>
+</footer>   
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
