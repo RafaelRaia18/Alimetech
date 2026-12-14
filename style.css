@@ -275,6 +275,13 @@ body {
     margin-bottom: 14px;
 }
 
+/* imagem dentro do quadrado do ícone */
+.img_icone {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
 /* destaque em verde */
 .destaque {
     display: block;
