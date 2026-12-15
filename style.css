@@ -1114,3 +1114,374 @@ body {
         padding: 8px 13px;
     }
 }
+/********************* PARTE DO SEJA PARCEIRO **********************/
+/* cards da página seja parceiro */
+.card-parceiro {
+    border: 0;
+    border-radius: var(--bs-border-radius-xl);
+    box-shadow: var(--bs-box-shadow-sm);
+}
+
+/* card de escolha (Empresas / ONGs) */
+.card-escolha.active {
+    border: 2px solid var(--bs-success);
+}
+
+/* selo "Mais de 150 parceiros ativos" sobre a foto */
+.selo-parceiros {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 1;
+    box-shadow: var(--bs-box-shadow);
+}
+/********************** PARTE DE COMO FUNCIONA********************* */
+
+/* container geral da página como funciona */
+.pagina-funciona {
+    color: #20282d;
+    padding-bottom: 15px;
+}
+
+/* espaçamento da intro */
+.funciona-introducao {
+    padding-top: 38px;
+    padding-bottom: 42px;
+}
+
+/* titulo da intro  */
+.funciona-etiqueta {
+    display: inline-block;
+    background-color: #e1f3e9;
+    color: #348568;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 7px 15px;
+    border-radius: 30px;
+    margin-bottom: 14px;
+    letter-spacing: 0.4px;
+}
+
+/* título principal da página */
+.funciona-introducao h1 {
+    font-size: clamp(29px, 4vw, 40px);
+    font-weight: 750;
+    color: #20282d;
+    margin-bottom: 12px;
+}
+
+/* texto descritivo */
+.funciona-introducao p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #606a6c;
+    font-size: 16px;
+    line-height: 1.7;
+}
+/* area das etapas  */
+.funciona-etapas {
+    position: relative;
+    padding-top: 10px;
+    padding-bottom: 22px;
+}
+
+/* linha do tempo */
+.linha-etapas {
+    position: absolute;
+    top: -16px;
+    left: 12.5%;
+    width: 75%;
+    height: 3px;
+    background: linear-gradient(to right, #319b78, #a8d9c4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ponto da linha do tempo */
+.ponto-etapa {
+    width: 15px;
+    height: 15px;
+    background-color: #319b78;
+    border: 3px solid #b9e4d1;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px #e5f5ed;
+}
+
+/* card de cada etapa */
+.card-etapa {
+    height: 100%;
+    background-color: #ffffff;
+    border: 1px solid #e0e7e3;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 7px 18px rgba(30, 60, 45, 0.09);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* houver do card  */
+.card-etapa:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(30, 60, 45, 0.14);
+}
+
+/* imagem na área superior*/
+
+.imagem-etapa {
+    width: 100%;
+    height: 155px;
+    padding: 13px 13px 0;
+    background-color: #ffffff;
+}
+
+/* imagem interna no card  */
+.imagem-etapa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #eaf3ed;
+}
+
+/* espaçamento dentro dos cards*/
+.conteudo-etapa {
+    padding: 14px 15px 18px;
+}
+
+/* titulo da etapa  */
+.conteudo-etapa h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #20282d;
+    margin-bottom: 9px;
+}
+
+/* destaque na etapa  */
+.conteudo-etapa h3 span {
+    color: #348568;
+}
+
+/* descrição da etapa  */
+.conteudo-etapa p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #626b6c;
+    margin-bottom: 15px;
+}
+
+/* badge de categoria  */
+.etapa-categoria {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #e5f3eb;
+    color: #348568;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    border-radius: 20px;
+}
+
+/* indicadores de ação */
+.funciona-resultados {
+    padding-top: 18px;
+    padding-bottom: 20px;
+}
+
+/* caixa de indicadores */
+.painel-indicadores {
+    background-color: #ffffff;
+    border: 1px solid #e0e7e3;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 5px 15px rgba(30, 60, 45, 0.07);
+}
+
+/* titulo dos indicadorees */
+.painel-indicadores h2 {
+    font-size: 19px;
+    font-weight: 750;
+    margin-bottom: 22px;
+    color: #20282d;
+}
+
+/* linha de cada indicador */
+.indicador-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #424d4c;
+    min-height: 40px;
+}
+
+/* ícone do indicador */
+.indicador-item i {
+    font-size: 21px;
+    color: #349b78;
+    flex-shrink: 0;
+}
+
+/* caixa de convite para cadastro*/
+.painel-convite {
+    background: linear-gradient(135deg, #e9f7ef, #f5fbf7);
+    border: 1px solid #dcece2;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+/* título de convite */
+.convite-texto h2 {
+    font-size: 19px;
+    font-weight: 750;
+    color: #253b32;
+    margin-bottom: 10px;
+}
+
+/* texto descritivo de convite */
+.convite-texto p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #586b60;
+    margin-bottom: 0;
+}
+
+/* agrupamento dos botões de convite */
+.convite-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+/* botão principal de convite */
+.btn-convite-principal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border-radius: 30px;
+    background-color: #319b78;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+/* hover do botão principal  */
+.btn-convite-principal:hover {
+    background-color: #267b60;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* botão secundario de convite  */
+.btn-convite-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 18px;
+    border-radius: 30px;
+    border: 1px solid #c7d7ce;
+    color: #293a32;
+    background-color: transparent;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+/* hover do secundario  */
+.btn-convite-secundario:hover {
+    background-color: #ffffff;
+    border-color: #319b78;
+    color: #267b60;
+}
+
+/* responsividade no celular */
+
+@media (max-width: 991px) {
+
+    .linha-etapas {
+        display: none;
+    }
+
+    .funciona-introducao {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .imagem-etapa {
+        height: 180px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .funciona-introducao {
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .funciona-introducao h1 {
+        font-size: 30px;
+    }
+
+    .funciona-introducao p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .funciona-etapas {
+        padding-top: 5px;
+    }
+
+    .imagem-etapa {
+        height: 200px;
+    }
+
+    .conteudo-etapa {
+        padding: 16px;
+    }
+
+    .conteudo-etapa h3 {
+        font-size: 18px;
+    }
+
+    .conteudo-etapa p {
+        font-size: 14px;
+    }
+
+    .painel-indicadores,
+    .painel-convite {
+        padding: 21px;
+    }
+
+    .convite-botoes {
+        flex-direction: column;
+    }
+
+    .btn-convite-principal,
+    .btn-convite-secundario {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .funciona-introducao h1 {
+        font-size: 27px;
+    }
+
+    .imagem-etapa {
+        height: 175px;
+    }
+}
